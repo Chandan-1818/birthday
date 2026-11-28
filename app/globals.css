@@ -1,26 +1,64 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-obsidian: #100b0d;
+  --bg-burgundy: #28151d;
+  --bg-wine: #3a2029;
+  --accent-rose: #b77c85;
+  --accent-champagne: #e8d5b7;
+  --text-cream: #f6ede5;
+  --text-muted: #b9a7a6;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-obsidian: var(--bg-obsidian);
+  --color-burgundy: var(--bg-burgundy);
+  --color-wine: var(--bg-wine);
+  --color-rose: var(--accent-rose);
+  --color-champagne: var(--accent-champagne);
+  --color-cream: var(--text-cream);
+  --color-muted: var(--text-muted);
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-hand: var(--font-caveat), cursive;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: #100b0d;
+  color: #f6ede5;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #100b0d;
+  color: #f6ede5;
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(183, 124, 133, 0.35);
+  color: #f6ede5;
+}
+
+/* Subtle film grain texture using pure CSS SVG noise */
+.film-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.06'/%3E%3C/svg%3E");
+}
+
+/* Warm parchment paper texture for scrapbook & letter */
+.paper-texture {
+  background-color: #f6ede5;
+  background-image:
+    radial-gradient(at 15% 20%, rgba(232, 213, 183, 0.45) 0px, transparent 55%),
+    radial-gradient(at 85% 80%, rgba(183, 124, 133, 0.12) 0px, transparent 50%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.4) 0%, rgba(232, 213, 183, 0.2) 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
