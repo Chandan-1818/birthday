@@ -219,49 +219,49 @@ export const REASONS_CONTENT = {
       id: 1,
       label: "Note I",
       message:
-        "Your smile has a way of making even an ordinary day feel special.",
+        "nenu nange nim uncle bakery ali sikidru kuda ali iro sweet aste sweet agidya adke ninna nekokke ista",
     },
     {
       id: 2,
       label: "Note II",
       message:
-        "I love the way you laugh. I wish I could save every little moment that makes you smile.",
+        "adu nanu ninna nekidaga atva kachidaga nenu kodo reaction andre nange ista adke ninge irritate adru kuda madtini",
     },
     {
       id: 3,
       label: "Note III",
       message:
-        "Your beautiful heart is one of the things I admire most about you.",
+        "Nin heart matte manasu beautiful agide adre nippu ina chanagi ide adke adu yella nange ista",
     },
     {
       id: 4,
       label: "Note IV",
       message:
-        "I love all the little things you do, even the ones you probably don't realize I notice.",
+        "I LOVE YOU PEDDUMMAAAA ❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️",
     },
     {
       id: 5,
       label: "Note V",
       message:
-        "Being around you makes ordinary moments feel like memories worth keeping.",
+        "nin jote iroke nange ista adke nenu yavaglu nan jote iru yellu bittu ogbeda",
     },
     {
       id: 6,
       label: "Note VI",
       message:
-        "Your presence makes things feel a little more peaceful and a lot more beautiful.",
+        "nenu idre saku nange tumba kushi agutte yak andre aga nanu ninge irritate madi nin kopa madkolo muka nodbahudu",
     },
     {
       id: 7,
       label: "Note VII",
       message:
-        "Some of my favorite memories are simply the moments I get to spend with you.",
+        "nenu nange irritate agi baiyodu andre nange ista but adre yavattu kuda serious agi baibeda avattu nenu baididdu nenp madkondre nange ena bhaya agutte",
     },
     {
       id: 8,
       label: "Note VIII",
       message:
-        "Whatever happens, never forget that you are my Chinnumma, and you will always be someone incredibly special to me.",
+        "NENU YENE MADU NAN JOTE IRU ILDE IRU NANNA MARTU ODRU KUDA NANU NINNA MARIYOLLA NANGE NENU YAVAGLU NENP IRTIYA THANKS FOR ALL THE BEAUTIFUL MEMORIES",
     },
   ] satisfies ReasonItem[],
 };
@@ -275,35 +275,35 @@ export const TIMELINE_CONTENT = {
       chapter: "Beginning",
       title: "The day we started talking.",
       description:
-        "Where small conversations quietly turned into the part of the day I looked forward to most.",
+        "UNCLE BAKERY ALI YAVATTU SIKIDDU ANTA NENP ILA ADRE NANU NENU MATADOKKE START MADI 1 YEAR AYTU",
     },
     {
       id: "tl-2",
       chapter: "Keepsake",
       title: "A memory I'll always keep.",
       description:
-        "One of those moments that didn't try to be grand, yet stayed in my heart forever.",
+        "NIN JOTE IRODU YELLA NENP IRUTTE ADKE NENU YAVAGLU NAN JOTE IRU ADRU NANU NENU ALL NIGHT MATADIDDU ANDRE DEC 3 2025 INDA ",
     },
     {
       id: "tl-3",
       chapter: "Together",
       title: "One of our favorite moments.",
       description:
-        "Just being near you, laughing effortlessly, and wishing time would move a little slower.",
+        "NANU NENU COMMIT AGIDU ANDRE NENU NANGE PROPOSE MADIDDU ANDRE JAN 3 2026 ADU NANGE E YEAR SIKID BEST GIFT",
     },
     {
       id: "tl-4",
       chapter: "29 November",
       title: "Today.",
       description:
-        "Celebrating you, Chinnumma — your warmth, your light, and everything you mean to me.",
+        "NENU NANU MATADAKKE START AGI 1 YEAR AYTU BUT EVATTU NIN DINA ENJOY YOUR LIFE AND HAPPY BIRTYDAY CHINNUMMA(PEDDUMMA),(ANGRYBIRD)",
     },
     {
       id: "tl-5",
       chapter: "Always",
       title: "All the memories still waiting for us.",
       description:
-        "Every unwritten chapter, quiet evening, and birthday still ahead of us.",
+        "NENU IRODU NAN MEMORIES MATTE PRESENT ALI BUT NENU NANGE FUTURE ALI KUDA BEKU NANU NENU JOTEGE 100TH YEAR WEDDING ANIVERSIRY MADKOLBEKU ADU ADRE SAKU",
     },
   ] satisfies TimelineEntry[],
 };
@@ -314,15 +314,16 @@ export const LOVE_LETTER_CONTENT = {
   envelopePrompt: "Tap to open your letter",
   salutation: "My Chinnumma,",
   paragraphs: [
-    "Happy birthday, my love.",
-    "I wish I could explain everything you mean to me using just words, but somehow words never seem enough.",
-    "You bring happiness into my life in ways you probably don't even realize. The little conversations, the laughs, the memories, and even the simplest moments with you mean more to me than I can explain.",
-    "Today, I hope you feel as special as you truly are.",
-    "I hope this year brings you happiness, peace, success, beautiful opportunities, unforgettable memories, and everything your heart wishes for.",
-    "Never forget how beautiful you are, not just on the outside, but in the way you care, the way you smile, and the person you are.",
-    "Thank you for being my Chinnumma.",
-    "And selfishly, I hope I get to be a part of many more birthdays, memories, adventures, laughs, and beautiful moments with you.",
-    "Happy birthday, my favorite person.",
+    "Happy birthday, peddummaaaaa.",
+    "nanu nenu matadakke start madi 1 year aytu adu estu bega agutte anta gotirlilla",
+    "nenu bandaga inda nenu nan life ali important part agidya adu yavaga inda start aytu gotilla but adu ena ange ide munde kuda irli",
+    "Evattu nenu hutid dina irbahudu but nenu nan life ali barbeku anta time start agid dina kuda edu",
+    "edu navu commit admele nin first birthday adre edanna estu simple agi madokke ista irlilla but nange bere dari ila promise next year ena memorable agi irutte",
+    "Nan life ali nenu kushi kotidya ade tara nin life kushi inda irli adu adre nange ade saku",
+    "Nan inda ninge tumba hurt agide bejar agide novu agide anta gottu adru kuda nanna bittu kotilla thanks adeke ",
+    "Thank you Chinnumma.(MY DEAR ANGRY BIRD) ",
+    "Ninge chinnumma anta yavagle karidru nenu nange ANGRU BIRD agi irtiya",
+    "LAST BUT VADHDIVSACHYA HARDIK SHUBHECHHA, MAJHYA DEAR CUTIE, SEXY ANI MAJHYA BABY ANGRY BIRD! ❤️😂😘"
   ],
   signature: "Forever your Muddumma. ❤️",
 };
